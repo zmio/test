@@ -7,3 +7,7 @@ def fname(arg):
 
 def new(arg):
     pass
+
+
+def old(arg):
+    pass
